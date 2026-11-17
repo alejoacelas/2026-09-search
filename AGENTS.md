@@ -1,6 +1,7 @@
 # Find
 
 Tags: server, search, prototype
+
 Scope: a keyword search prototype over Simple English Wikipedia, served from the agent
 server to devices on the tailnet at http://agent-server/. [README.md](README.md) covers
 the data, behaviour and rebuild steps.

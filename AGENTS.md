@@ -12,7 +12,7 @@ the data, behaviour and rebuild steps.
   Tailscale Serve proxies tailnet HTTP port 80 to it. Deploy by copying the files there
   as the README shows, then `systemctl --user restart search.service`.
 - The server itself is documented in
-  [`~/best/ops/server`](/Users/alejo/best/ops/server/docs/setup.md).
+  [`~/best/systems/server`](/Users/alejo/best/systems/server/docs/setup.md).
 
 On 2026-10-03, 18 requests from the Mac had a 43 ms median total time and 4 ms median
 server search time; the slowest took 477 ms. A one-letter query took about 298 ms,
